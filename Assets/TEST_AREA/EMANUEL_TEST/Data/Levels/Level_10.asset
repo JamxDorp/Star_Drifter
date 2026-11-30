@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c56c43a32e917d24a813c4368b7723ce, type: 3}
+  m_Name: Level_10
+  m_EditorClassIdentifier: Assembly-CSharp::StarDrifter.Core.LevelData
+  _levelId: Level_10
+  _lineBudget: 8
+  _par: 6
+  _stars:
+  - _starId: s1
+    _type: {fileID: 11400000, guid: 856af61098f5bb648beb1375b8984e9a, type: 2}
+    _position: {x: -1.4, y: -3}
+  - _starId: s2
+    _type: {fileID: 11400000, guid: 856af61098f5bb648beb1375b8984e9a, type: 2}
+    _position: {x: 1.4, y: -3}
+  - _starId: g1
+    _type: {fileID: 11400000, guid: 02464a0d374366d498c0511039219697, type: 2}
+    _position: {x: -0.7, y: -1}
+  - _starId: g2
+    _type: {fileID: 11400000, guid: f600ae0af7723ce4680d3a806ca3d53b, type: 2}
+    _position: {x: 0.7, y: -1}
+  - _starId: g3
+    _type: {fileID: 11400000, guid: ed1d20f4c7fe09a45a876e027e3431a3, type: 2}
+    _position: {x: -0.3, y: 0.6}
+  - _starId: g4
+    _type: {fileID: 11400000, guid: 7accb9493d7cd484ebc02ed9ddde1bb8, type: 2}
+    _position: {x: 0.3, y: 0.6}
+  - _starId: g5
+    _type: {fileID: 11400000, guid: 73208c5f1ae62864096f24dcf760cab0, type: 2}
+    _position: {x: 0, y: 1.6}
+  - _starId: t1
+    _type: {fileID: 11400000, guid: 354cd4c7dfb4980418f2e2d72c4f7fca, type: 2}
+    _position: {x: 0, y: 2.8}
+  _figureName: figure_10

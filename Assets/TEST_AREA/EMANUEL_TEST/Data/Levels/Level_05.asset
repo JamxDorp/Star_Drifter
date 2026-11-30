@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c56c43a32e917d24a813c4368b7723ce, type: 3}
+  m_Name: Level_05
+  m_EditorClassIdentifier: Assembly-CSharp::StarDrifter.Core.LevelData
+  _levelId: Level_05
+  _lineBudget: 4
+  _par: 2
+  _stars:
+  - _starId: s1
+    _type: {fileID: 11400000, guid: 856af61098f5bb648beb1375b8984e9a, type: 2}
+    _position: {x: 0, y: -3}
+  - _starId: g1
+    _type: {fileID: 11400000, guid: ed1d20f4c7fe09a45a876e027e3431a3, type: 2}
+    _position: {x: 0, y: 0}
+  - _starId: t1
+    _type: {fileID: 11400000, guid: 354cd4c7dfb4980418f2e2d72c4f7fca, type: 2}
+    _position: {x: 0, y: 3}
+  _figureName: figure_05
