@@ -16,20 +16,20 @@ namespace StarDrifter.Core
     [CreateAssetMenu(fileName = "StarType_", menuName = "Star Drifter/Star Type")]
     public class StarType : ScriptableObject
     {
-        [SerializeField] private StarKind _kind;
-        [SerializeField] private string _displayName;
-        [SerializeField] private int _maxInputs;
-        [SerializeField] private int _maxOutputs;
-        [SerializeField] private Color _color = Color.white;
-        [SerializeField] private Sprite _sprite;
+        [SerializeField] private StarKind kind;
+        [SerializeField] private string displayName;
+        [SerializeField] private int maxInputs;
+        [SerializeField] private int maxOutputs;
+        [SerializeField] private Color color = Color.white;
+        [SerializeField] private Sprite sprite;
 
-        public StarKind Kind => _kind;
-        public string DisplayName => _displayName;
-        public int MaxInputs => _maxInputs;
-        public int MaxOutputs => _maxOutputs;
-        public Color Color => _color;
-        public Sprite Sprite => _sprite;
-        public bool IsSource => _kind == StarKind.Source;
-        public bool IsTarget => _kind == StarKind.Target;
+        public StarKind Kind => kind;
+        public string DisplayName => displayName;
+        public int MaxInputs => maxInputs;
+        public int MaxOutputs => maxOutputs;
+        public Color Color => color;
+        public Sprite Sprite => sprite;
+        public bool IsSource => kind == StarKind.Source;
+        public bool IsTarget => kind == StarKind.Target;
     }
 }
