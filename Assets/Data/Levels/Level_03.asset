@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b382e93dc230574e87e6a1ae1efbb49, type: 3}
+  m_Name: Level_03
+  m_EditorClassIdentifier: StarDrifter.Runtime::StarDrifter.Data.LevelData
+  levelNumber: 3
+  levelTitle: Converging Light
+  constellationName: The Chalice
+  storyCaption: Dual stars wait for two streams of light to meet.
+  lineBudget: 3
+  optimalMoves: 3
+  maxLinkDistance: 3.8
+  stars:
+  - starType: 0
+    position: {x: -2.2, y: -2.6}
+    startLit: 1
+  - starType: 0
+    position: {x: 0, y: -2.6}
+    startLit: 0
+  - starType: 0
+    position: {x: 2.2, y: -2.6}
+    startLit: 1
+  - starType: 2
+    position: {x: 0, y: 0}
+    startLit: 0
+  - starType: 6
+    position: {x: 0, y: 2.6}
+    startLit: 0
+  constellationFigure: {fileID: 21300000, guid: ea18414cac8e8b848a4f31ff8cf3ea12, type: 3}
+  mapNormalizedPosition: {x: 0.32, y: 0.3}
+  optimalVisualSegments: []
