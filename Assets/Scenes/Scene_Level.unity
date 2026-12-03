@@ -7039,6 +7039,38 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3016358315180269691, guid: 523457afcffdce4468c4029391b37619, type: 3}
+      propertyPath: removeLinkClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 5f40d9d29deb80c46aeb3525807412dd, type: 3}
+    - target: {fileID: 3016358315180269691, guid: 523457afcffdce4468c4029391b37619, type: 3}
+      propertyPath: ambientLoopClip
+      value: 
+      objectReference: {fileID: 8300000, guid: ef758e58d557d434bbecbcad819c357c, type: 3}
+    - target: {fileID: 3016358315180269691, guid: 523457afcffdce4468c4029391b37619, type: 3}
+      propertyPath: invalidLinkClip
+      value: 
+      objectReference: {fileID: 8300000, guid: e6153d0f03e65e14bb1d1a74d0d87e7b, type: 3}
+    - target: {fileID: 3016358315180269691, guid: 523457afcffdce4468c4029391b37619, type: 3}
+      propertyPath: CompletePuzzleMelodyClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ea9a38bf25272f4a813873b6d5bbe31, type: 3}
+    - target: {fileID: 3016358315180269691, guid: 523457afcffdce4468c4029391b37619, type: 3}
+      propertyPath: scaleNoteClips.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3016358315180269691, guid: 523457afcffdce4468c4029391b37619, type: 3}
+      propertyPath: 'scaleNoteClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 36bb8062dff128241966c893f0646849, type: 3}
+    - target: {fileID: 3016358315180269691, guid: 523457afcffdce4468c4029391b37619, type: 3}
+      propertyPath: 'scaleNoteClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 2f973dc1ea1964542993015ba29ba934, type: 3}
+    - target: {fileID: 3016358315180269691, guid: 523457afcffdce4468c4029391b37619, type: 3}
+      propertyPath: 'scaleNoteClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 90ba4df66326ec74d893974e74f2cc91, type: 3}
     - target: {fileID: 8733462562480502567, guid: 523457afcffdce4468c4029391b37619, type: 3}
       propertyPath: m_Name
       value: AudioManager
@@ -13062,7 +13094,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 7.111111, y: 7.111111}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 0

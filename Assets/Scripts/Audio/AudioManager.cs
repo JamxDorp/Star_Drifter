@@ -18,6 +18,7 @@ namespace StarDrifter.Audio
         [SerializeField] private AudioClip removeLinkClip;
         [SerializeField] private AudioClip invalidLinkClip;
         [SerializeField] private AudioClip uiClickClip;
+        [SerializeField] private AudioClip CompletePuzzleMelodyClip;
 
         [Header("Optional Musical Scale Clips (Ascending)")]
         [SerializeField] private AudioClip[] scaleNoteClips;
@@ -169,16 +170,9 @@ namespace StarDrifter.Audio
 
         public void PlayCompletionMelody()
         {
-            StartCoroutine(PlayCompletionArpeggioRoutine());
-        }
-
-        private IEnumerator PlayCompletionArpeggioRoutine()
-        {
-            int[] arpeggio = { 0, 2, 4, 5, 7 };
-            for (int i = 0; i < arpeggio.Length; i++)
+            if (CompletePuzzleMelodyClip != null)
             {
-                PlayScaleNote(arpeggio[i], 0.7f);
-                yield return new WaitForSecondsRealtime(0.11f);
+                PlayOneShot(CompletePuzzleMelodyClip, 0.8f);
             }
         }
 
