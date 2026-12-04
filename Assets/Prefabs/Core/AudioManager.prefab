@@ -307,8 +307,9 @@ MonoBehaviour:
   mixer: {fileID: 24100000, guid: 904ac29a40cec714c951996f92e609b3, type: 2}
   musicSource: {fileID: 497459383566261928}
   sfxSource: {fileID: 5891649967680126939}
-  ambientLoopClip: {fileID: 8300000, guid: ef758e58d557d434bbecbcad819c357c, type: 3}
-  validLinkClip: {fileID: 0}
+  ambientMenuLoopClip: {fileID: 8300000, guid: 11c2385560cd53849a4a449520439f82, type: 3}
+  ambientGameplayLoopClip: {fileID: 8300000, guid: ef758e58d557d434bbecbcad819c357c, type: 3}
+  validLinkClip: {fileID: 8300000, guid: 80b08de0d8ff2fd4494d1dfbe1314856, type: 3}
   removeLinkClip: {fileID: 8300000, guid: 5f40d9d29deb80c46aeb3525807412dd, type: 3}
   invalidLinkClip: {fileID: 8300000, guid: e6153d0f03e65e14bb1d1a74d0d87e7b, type: 3}
   uiClickClip: {fileID: 0}
