@@ -14,6 +14,7 @@ namespace StarDrifter.UI
         [SerializeField] private TMP_Text totalStarsText;
         [SerializeField] private TMP_Text narrativeNoteText;
         [SerializeField] private Button finalCreditsButton;
+        [SerializeField] private List<Button> levelButtons;
 
         [Header("Visual Style")]
         [SerializeField] private Sprite nodeCircleSprite;
@@ -41,6 +42,16 @@ namespace StarDrifter.UI
             }
 
             IReadOnlyList<LevelData> levels = catalog.Levels;
+
+            for (int i = 0; i < levelButtons.Count; i++)
+            {
+                LevelData lvl = levels[i];
+                if (lvl == null) continue;
+
+                int levelNum = lvl.LevelNumber;
+                bool unlocked = gm.IsLevelUnlocked(levelNum);
+                int bestStars = gm.GetBestStars(levelNum);
+            }
 
             if (totalStarsText != null)
             {
