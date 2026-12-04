@@ -44,9 +44,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ae657030eedde044bc35d09e3f3bfab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: StarDrifter.Runtime::StarDrifter.Audio.AudioManager
-  ambientLoopClip: {fileID: 0}
+  ambientLoopClip: {fileID: 8300000, guid: ef758e58d557d434bbecbcad819c357c, type: 3}
   validLinkClip: {fileID: 0}
-  removeLinkClip: {fileID: 0}
-  invalidLinkClip: {fileID: 0}
+  removeLinkClip: {fileID: 8300000, guid: 5f40d9d29deb80c46aeb3525807412dd, type: 3}
+  invalidLinkClip: {fileID: 8300000, guid: e6153d0f03e65e14bb1d1a74d0d87e7b, type: 3}
   uiClickClip: {fileID: 0}
-  scaleNoteClips: []
+  CompletePuzzleMelodyClip: {fileID: 8300000, guid: 7ea9a38bf25272f4a813873b6d5bbe31, type: 3}
+  scaleNoteClips:
+  - {fileID: 8300000, guid: 36bb8062dff128241966c893f0646849, type: 3}
+  - {fileID: 8300000, guid: 2f973dc1ea1964542993015ba29ba934, type: 3}
+  - {fileID: 8300000, guid: 90ba4df66326ec74d893974e74f2cc91, type: 3}
