@@ -4,9 +4,6 @@ using UnityEngine;
 
 namespace StarDrifter.Core
 {
-    /// <summary>
-    /// Serializable local save payload persisted to JSON on the player's device.
-    /// </summary>
     [Serializable]
     public sealed class SaveData
     {
@@ -60,9 +57,6 @@ namespace StarDrifter.Core
         }
     }
 
-    /// <summary>
-    /// Handles automatic local JSON persistence for progress, star ratings, and audio settings.
-    /// </summary>
     public static class SaveSystem
     {
         private const string FileName = "stardrifter_save.json";

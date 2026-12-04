@@ -1,22 +1,16 @@
 namespace StarDrifter.Core
 {
-    /// <summary>
-    /// All star archetypes defined in the Star Drifter GDD.
-    /// </summary>
     public enum StarType
     {
         Source = 0,
-        Simple = 1,   // OR (2 inputs)
-        Dual = 2,     // AND (2 inputs)
-        Contrary = 3, // XOR (2 inputs)
-        Eclipse = 4,  // NOT (1 input)
-        Pulsar = 5,   // Memory latch (1 input)
-        Target = 6    // Level goal (1 input)
+        Simple = 1,
+        Dual = 2,
+        Contrary = 3,
+        Eclipse = 4,
+        Pulsar = 5,
+        Target = 6
     }
 
-    /// <summary>
-    /// Reasons a player's attempted link can be rejected.
-    /// </summary>
     public enum LinkRejectionReason
     {
         None = 0,
@@ -31,9 +25,6 @@ namespace StarDrifter.Core
         LineBudgetReached = 9
     }
 
-    /// <summary>
-    /// Canonical Unity scene names matching Assets/Scenes/.
-    /// </summary>
     public static class GameSceneNames
     {
         public const string MainMenu = "Scene_MainMenu";

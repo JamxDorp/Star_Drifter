@@ -5,10 +5,6 @@ using UnityEngine;
 
 namespace StarDrifter.Gameplay
 {
-    /// <summary>
-    /// Interactive 2D star node on the puzzle sky. Handles sprite state swaps, pixel-friendly glow/pulse,
-    /// input capacity dots, reach indicator ring, and invalid-action shake feedback.
-    /// </summary>
     [RequireComponent(typeof(SpriteRenderer), typeof(CircleCollider2D))]
     public sealed class StarNode : MonoBehaviour
     {
@@ -167,7 +163,6 @@ namespace StarDrifter.Gameplay
             }
 
             rangeRingRenderer.enabled = true;
-            // Range ring sprite is 1 world unit diameter (radius 0.5) before scaling; compensate for StarNode scale.
             float compensated = (worldRadius * 2f) / Mathf.Max(0.01f, transform.localScale.x);
             rangeRingRenderer.transform.localScale = new Vector3(compensated, compensated, 1f);
             rangeRingRenderer.color = new Color(0.55f, 0.72f, 0.98f, 0.18f);

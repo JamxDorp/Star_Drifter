@@ -3,11 +3,6 @@ using UnityEngine;
 
 namespace StarDrifter.Audio
 {
-    /// <summary>
-    /// Persistent audio service handling the calm ambient loop, glassy musical-scale star chimes,
-    /// link draw/remove feedback, and muted invalid-action sounds.
-    /// Uses optional Inspector AudioClips and synthesizes clean procedural fallbacks when unassigned.
-    /// </summary>
     public sealed class AudioManager : MonoBehaviour
     {
         public static AudioManager Instance { get; private set; }
@@ -36,19 +31,18 @@ namespace StarDrifter.Audio
         private float _musicVolume = 0.65f;
         private float _sfxVolume = 0.85f;
 
-        // C Major Pentatonic frequencies across 2 octaves for calm, harmonious melodies.
         private static readonly float[] ScaleFrequencies =
         {
-            523.25f, // C5
-            587.33f, // D5
-            659.25f, // E5
-            783.99f, // G5
-            880.00f, // A5
-            1046.50f, // C6
-            1174.66f, // D6
-            1318.51f, // E6
-            1567.98f, // G6
-            1760.00f  // A6
+            523.25f,
+            587.33f,
+            659.25f,
+            783.99f,
+            880.00f,
+            1046.50f,
+            1174.66f,
+            1318.51f,
+            1567.98f,
+            1760.00f
         };
 
         public float MusicVolume => _musicVolume;
@@ -248,11 +242,10 @@ namespace StarDrifter.Audio
         private static AudioClip CreateAmbientPadClip(string name)
         {
             const int sampleRate = 24000;
-            const float duration = 8.0f; // Exact integer-cycle friendly pad loop
+            const float duration = 8.0f;
             int samples = Mathf.RoundToInt(sampleRate * duration);
             float[] data = new float[samples];
 
-            // Soft C-major-9 celestial drone frequencies tuned to complete integer cycles over 8s.
             float[] padFreqs = { 130.75f, 196.00f, 246.875f, 293.625f };
             float[] padAmps = { 0.055f, 0.035f, 0.025f, 0.020f };
 

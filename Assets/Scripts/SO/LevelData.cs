@@ -5,9 +5,6 @@ using UnityEngine;
 
 namespace StarDrifter.Data
 {
-    /// <summary>
-    /// Serializable placement for one star in a level sky.
-    /// </summary>
     [Serializable]
     public struct StarPlacement
     {
@@ -23,9 +20,6 @@ namespace StarDrifter.Data
         }
     }
 
-    /// <summary>
-    /// Data-driven definition for a single Star Drifter puzzle level.
-    /// </summary>
     [CreateAssetMenu(fileName = "Level_01", menuName = "Star Drifter/Level Data")]
     public sealed class LevelData : ScriptableObject
     {
@@ -92,9 +86,6 @@ namespace StarDrifter.Data
             constellationFigure = figure;
         }
 
-        /// <summary>
-        /// Computes 1 to 3 star rating based on moves used vs optimal moves (GDD Section 3.4).
-        /// </summary>
         public int CalculateStarRating(int movesUsed)
         {
             if (movesUsed <= optimalMoves)

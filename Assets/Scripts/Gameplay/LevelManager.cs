@@ -9,11 +9,6 @@ using UnityEngine;
 
 namespace StarDrifter.Gameplay
 {
-    /// <summary>
-    /// Controls the active puzzle level: spawns stars, tracks moves/budget/undo,
-    /// runs bottom-to-top logic evaluation, animates rising light waves + musical notes,
-    /// and reveals the constellation upon solving.
-    /// </summary>
     public sealed class LevelManager : MonoBehaviour
     {
         [Serializable]
@@ -375,7 +370,6 @@ namespace StarDrifter.Gameplay
 
         private IEnumerator AnimatePropagationRoutine(NetworkEvalResult result)
         {
-            // Sort stars bottom-to-top so light appears to climb and sing upward in height order.
             List<int> heightOrder = new List<int>(_starNodes.Count);
             for (int i = 0; i < _starNodes.Count; i++)
             {
@@ -387,7 +381,6 @@ namespace StarDrifter.Gameplay
                 return cmp != 0 ? cmp : _evalNodes[a].Position.x.CompareTo(_evalNodes[b].Position.x);
             });
 
-            // Group stars by approximate Y-tier so same-height stars shimmer together cleanly.
             int litMelodyStep = 0;
             int idx = 0;
             while (idx < heightOrder.Count)
@@ -413,7 +406,6 @@ namespace StarDrifter.Gameplay
                         }
                     }
 
-                    // Animate outgoing links from this star upward.
                     for (int l = 0; l < _links.Count; l++)
                     {
                         if (_links[l].FromIndex == starIdx)

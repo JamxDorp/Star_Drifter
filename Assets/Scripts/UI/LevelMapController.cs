@@ -8,10 +8,6 @@ using UnityEngine.UI;
 
 namespace StarDrifter.UI
 {
-    /// <summary>
-    /// Displays the 10-level sky constellation map, where nodes form one connected sky picture.
-    /// Shows unlock state, 1-3 star ratings, constellation glow on late chapters, and navigation.
-    /// </summary>
     public sealed class LevelMapController : MonoBehaviour
     {
         [Header("Containers")]
@@ -75,7 +71,6 @@ namespace StarDrifter.UI
                 _spawnedNodes.Add(nodeRect);
             }
 
-            // Connect the 10 nodes to form a grand connected sky constellation.
             if (linesLayer != null)
             {
                 for (int i = 0; i < _spawnedNodes.Count - 1; i++)
@@ -87,7 +82,6 @@ namespace StarDrifter.UI
                         bothCompleted ? litSkyLineColor : dimSkyLineColor);
                 }
 
-                // Close the outer celestial ring once Levels 9-10 are reached (GDD 4.2).
                 if (_spawnedNodes.Count >= 10)
                 {
                     bool ringLit = gm.SaveData.gameCompleted;
@@ -151,7 +145,6 @@ namespace StarDrifter.UI
                 GameManager.EnsureInstance().LoadLevel(targetLevel);
             });
 
-            // Number label inside node
             GameObject labelGo = new GameObject("Number", typeof(RectTransform), typeof(TextMeshProUGUI));
             RectTransform labelRect = labelGo.GetComponent<RectTransform>();
             labelRect.SetParent(rect, false);
@@ -167,7 +160,6 @@ namespace StarDrifter.UI
             tmp.alignment = TextAlignmentOptions.Center;
             tmp.color = unlocked ? new Color(0.05f, 0.08f, 0.14f, 1f) : new Color(0.75f, 0.82f, 0.92f, 0.65f);
 
-            // Title & stars below node
             GameObject titleGo = new GameObject("Caption", typeof(RectTransform), typeof(TextMeshProUGUI));
             RectTransform titleRect = titleGo.GetComponent<RectTransform>();
             titleRect.SetParent(rect, false);

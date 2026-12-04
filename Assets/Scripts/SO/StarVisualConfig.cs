@@ -5,9 +5,6 @@ using UnityEngine;
 
 namespace StarDrifter.Data
 {
-    /// <summary>
-    /// Visual sprites and jargon-free accessibility rule descriptions for a single star type.
-    /// </summary>
     [Serializable]
     public struct StarVisualEntry
     {
@@ -21,9 +18,6 @@ namespace StarDrifter.Data
         public Color darkTint;
     }
 
-    /// <summary>
-    /// ScriptableObject mapping each StarType to its pixel-art sprites and hover card descriptions.
-    /// </summary>
     [CreateAssetMenu(fileName = "StarVisualConfig", menuName = "Star Drifter/Star Visual Config")]
     public sealed class StarVisualConfig : ScriptableObject
     {

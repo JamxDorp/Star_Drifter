@@ -7,10 +7,6 @@ using UnityEngine.InputSystem;
 
 namespace StarDrifter.Gameplay
 {
-    /// <summary>
-    /// Handles mouse click-and-drag constellation drawing, click-to-remove links,
-    /// hover rule card updates, snap-back visual feedback, and keyboard shortcuts (Ctrl+Z, R, Esc).
-    /// </summary>
     public sealed class LinkController : MonoBehaviour
     {
         [Header("Scene References")]

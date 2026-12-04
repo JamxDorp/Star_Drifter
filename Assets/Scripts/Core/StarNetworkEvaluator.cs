@@ -4,9 +4,6 @@ using UnityEngine;
 
 namespace StarDrifter.Core
 {
-    /// <summary>
-    /// Lightweight immutable star descriptor used by the pure logic evaluator.
-    /// </summary>
     public readonly struct StarEvalNode
     {
         public readonly int Index;
@@ -23,9 +20,6 @@ namespace StarDrifter.Core
         }
     }
 
-    /// <summary>
-    /// Directed upward link between two star indices.
-    /// </summary>
     [Serializable]
     public struct LinkEdge : IEquatable<LinkEdge>
     {
@@ -43,9 +37,6 @@ namespace StarDrifter.Core
         public override int GetHashCode() => HashCode.Combine(FromIndex, ToIndex);
     }
 
-    /// <summary>
-    /// Result of a full bottom-to-top network evaluation pass.
-    /// </summary>
     public sealed class NetworkEvalResult
     {
         public bool[] StarLit { get; }
@@ -69,17 +60,11 @@ namespace StarDrifter.Core
         }
     }
 
-    /// <summary>
-    /// Pure C# evaluator for Star Drifter's bottom-to-top star network rules.
-    /// </summary>
     public static class StarNetworkEvaluator
     {
         public const float UpwardEpsilon = 0.0001f;
         public const float IntermediateStarClearance = 0.35f;
 
-        /// <summary>
-        /// Maximum incoming connections allowed by GDD Section 3.1 &amp; 3.3.
-        /// </summary>
         public static int GetMaxInputs(StarType type)
         {
             return type switch
@@ -95,9 +80,6 @@ namespace StarDrifter.Core
             };
         }
 
-        /// <summary>
-        /// Validates whether a candidate link from -> to satisfies all GDD rules.
-        /// </summary>
         public static LinkRejectionReason ValidateLink(
             IReadOnlyList<StarEvalNode> nodes,
             IReadOnlyList<LinkEdge> existingLinks,
@@ -191,10 +173,6 @@ namespace StarDrifter.Core
             return LinkRejectionReason.None;
         }
 
-        /// <summary>
-        /// Evaluates every star in ascending Y-order in a single bottom-to-top pass.
-        /// Updates a copy of pulsarLatchedStates and returns full evaluation state.
-        /// </summary>
         public static NetworkEvalResult Evaluate(
             IReadOnlyList<StarEvalNode> nodes,
             IReadOnlyList<LinkEdge> links,
@@ -227,7 +205,6 @@ namespace StarDrifter.Core
                 }
             }
 
-            // Sort indices in ascending order of Y (then X, then Index for determinism).
             int[] evalOrder = new int[count];
             for (int i = 0; i < count; i++)
             {
@@ -268,27 +245,22 @@ namespace StarDrifter.Core
                         break;
 
                     case StarType.Simple:
-                        // Lights if at least 1 connected input is lit.
                         lit = inputs.Count > 0 && litInputCount >= 1;
                         break;
 
                     case StarType.Dual:
-                        // Lights only if both inputs are connected and lit (missing inputs count as dark).
                         lit = inputs.Count == 2 && litInputCount == 2;
                         break;
 
                     case StarType.Contrary:
-                        // Lights if connected and exactly 1 input is lit (missing 2nd input counts as dark).
                         lit = inputs.Count > 0 && litInputCount == 1;
                         break;
 
                     case StarType.Eclipse:
-                        // No connected input stays dark; 1 connected dark input lights up.
                         lit = inputs.Count == 1 && !starLit[inputs[0]];
                         break;
 
                     case StarType.Pulsar:
-                        // Once lit, retains lit state until reset/undo even if input goes dark or is removed.
                         if (nextLatched[idx])
                         {
                             lit = true;
@@ -330,9 +302,6 @@ namespace StarDrifter.Core
             return new NetworkEvalResult(starLit, nextLatched, linkCarryingLight, incomingCounts, targetLit);
         }
 
-        /// <summary>
-        /// Converts a link rejection reason into a brief, jargon-free player message.
-        /// </summary>
         public static string GetRejectionMessage(LinkRejectionReason reason)
         {
             return reason switch

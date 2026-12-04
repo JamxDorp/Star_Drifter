@@ -3,10 +3,6 @@ using UnityEngine;
 
 namespace StarDrifter.Data
 {
-    /// <summary>
-    /// Central catalog referencing the 10 ordered LevelData assets and shared StarVisualConfig.
-    /// Placed in Resources/LevelCatalog so any scene can bootstrap seamlessly in Editor or Player.
-    /// </summary>
     [CreateAssetMenu(fileName = "LevelCatalog", menuName = "Star Drifter/Level Catalog")]
     public sealed class LevelCatalog : ScriptableObject
     {

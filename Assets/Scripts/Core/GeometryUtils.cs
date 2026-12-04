@@ -2,25 +2,15 @@ using UnityEngine;
 
 namespace StarDrifter.Core
 {
-    /// <summary>
-    /// Pure 2D computational geometry utilities for link intersection and hit testing.
-    /// </summary>
     public static class GeometryUtils
     {
         private const float Epsilon = 1e-5f;
 
-        /// <summary>
-        /// Signed 2D cross product (orientation) of ordered triplet (a, b, c).
-        /// Positive = counter-clockwise, negative = clockwise, ~0 = collinear.
-        /// </summary>
         public static float Orientation(Vector2 a, Vector2 b, Vector2 c)
         {
             return (b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x);
         }
 
-        /// <summary>
-        /// Returns true if point p lies on closed segment [a, b].
-        /// </summary>
         public static bool IsPointOnSegment(Vector2 a, Vector2 b, Vector2 p)
         {
             return p.x >= Mathf.Min(a.x, b.x) - Epsilon &&
@@ -30,17 +20,12 @@ namespace StarDrifter.Core
                    Mathf.Abs(Orientation(a, b, p)) <= Epsilon;
         }
 
-        /// <summary>
-        /// Checks whether candidate link (p1->p2, star indices idP1->idP2) crosses existing link (q1->q2, idQ1->idQ2).
-        /// Links sharing a single endpoint star do NOT cross unless they overlap collinearly in the same direction.
-        /// </summary>
         public static bool SegmentsIntersect(
             Vector2 p1, Vector2 p2, int idP1, int idP2,
             Vector2 q1, Vector2 q2, int idQ1, int idQ2)
         {
             if (idP1 == idQ1 || idP1 == idQ2 || idP2 == idQ1 || idP2 == idQ2)
             {
-                // Identical endpoints or shared single endpoint: only reject collinear same-ray overlap.
                 Vector2 shared;
                 Vector2 endA;
                 Vector2 endB;
@@ -94,9 +79,6 @@ namespace StarDrifter.Core
             return false;
         }
 
-        /// <summary>
-        /// Shortest Euclidean distance from a point to line segment [a, b].
-        /// </summary>
         public static float DistancePointToSegment(Vector2 point, Vector2 a, Vector2 b)
         {
             Vector2 ab = b - a;
@@ -111,9 +93,6 @@ namespace StarDrifter.Core
             return Vector2.Distance(point, projection);
         }
 
-        /// <summary>
-        /// Returns true if point lies strictly closer than radius to the interior of segment [a, b].
-        /// </summary>
         public static bool DoesSegmentPassThroughPoint(Vector2 point, Vector2 a, Vector2 b, float radius)
         {
             return DistancePointToSegment(point, a, b) < radius;

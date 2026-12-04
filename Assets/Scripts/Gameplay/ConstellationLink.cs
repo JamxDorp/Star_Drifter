@@ -3,10 +3,6 @@ using UnityEngine;
 
 namespace StarDrifter.Gameplay
 {
-    /// <summary>
-    /// Visual and clickable constellation link connecting a lower star to a higher star.
-    /// Glows gold when carrying light and stays dim when unpowered, with an upward light pulse orb.
-    /// </summary>
     [RequireComponent(typeof(LineRenderer), typeof(EdgeCollider2D))]
     public sealed class ConstellationLink : MonoBehaviour
     {

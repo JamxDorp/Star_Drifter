@@ -5,9 +5,6 @@ using UnityEngine;
 
 namespace StarDrifter.UI
 {
-    /// <summary>
-    /// Controls the Final Sky / Credits screen shown after completing Level 10.
-    /// </summary>
     public sealed class FinalCreditsController : MonoBehaviour
     {
         [SerializeField] private TMP_Text starsEarnedText;

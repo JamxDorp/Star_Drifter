@@ -6,10 +6,6 @@ using UnityEngine.SceneManagement;
 
 namespace StarDrifter.Core
 {
-    /// <summary>
-    /// Persistent application coordinator managing scene transitions, active level selection,
-    /// and local save progression.
-    /// </summary>
     public sealed class GameManager : MonoBehaviour
     {
         public static GameManager Instance { get; private set; }

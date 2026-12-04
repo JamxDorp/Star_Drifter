@@ -6,9 +6,6 @@ using UnityEngine.UI;
 
 namespace StarDrifter.UI
 {
-    /// <summary>
-    /// Controls the Main Menu screen: Play, Level Map, Sound Settings, and Quit.
-    /// </summary>
     public sealed class MainMenuController : MonoBehaviour
     {
         [Header("Panels")]

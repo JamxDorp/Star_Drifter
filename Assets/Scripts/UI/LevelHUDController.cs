@@ -8,11 +8,6 @@ using UnityEngine.UI;
 
 namespace StarDrifter.UI
 {
-    /// <summary>
-    /// Controls all in-level UI: HUD counters, projected stars, action buttons,
-    /// feedback toasts, pause menu (with audio sliders and visual rule guide),
-    /// and the level-complete celebration overlay.
-    /// </summary>
     public sealed class LevelHUDController : MonoBehaviour
     {
         [Header("Dependencies")]
@@ -223,7 +218,6 @@ namespace StarDrifter.UI
             ApplyStarTint(completeStarIcons, earnedStars);
         }
 
-        // UI Button Hooks
         public void OnUndoClicked()
         {
             levelManager?.Undo();

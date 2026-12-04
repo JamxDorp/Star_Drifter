@@ -7,10 +7,6 @@ using UnityEngine.UI;
 
 namespace StarDrifter.UI
 {
-    /// <summary>
-    /// Floating hover card displaying a star's icon, accessible title, one-sentence rule,
-    /// and current incoming link slots without relying on logic-gate jargon.
-    /// </summary>
     public sealed class HoverRuleCardUI : MonoBehaviour
     {
         [SerializeField] private RectTransform cardRect;
@@ -121,7 +117,6 @@ namespace StarDrifter.UI
             float minY = -halfCanvas.y + cardSize.y + 16f;
             float maxY = halfCanvas.y - 16f;
 
-            // Flip left or up if near screen edge so card never clips.
             if (targetPos.x > maxX)
             {
                 targetPos.x = localPoint.x - cardSize.x - Mathf.Abs(cursorOffset.x);
