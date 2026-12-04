@@ -53,7 +53,12 @@ AudioMixerController:
     name: MusicVolume
   - guid: 5639899b57327344c94f6ca2c5be9fc7
     name: SfxVolume
-  m_AudioMixerGroupViews: []
+  m_AudioMixerGroupViews:
+  - guids:
+    - dce01698b5234b342b4aa1d37c500c1c
+    - 9e87e36193bad7b44b309661d27b4db3
+    - 5a20cec330a965d459cc42f290c45b0d
+    name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
 --- !u!243 &24300002

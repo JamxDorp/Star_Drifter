@@ -31,20 +31,20 @@ MonoBehaviour:
     startLit: 0
   - starType: 0
     position: {x: 3, y: -2.8}
-    startLit: 0
+    startLit: 1
   - starType: 4
     position: {x: -2.2, y: -1}
     startLit: 0
   - starType: 5
     position: {x: 0.6, y: -1}
     startLit: 0
-  - starType: 4
+  - starType: 3
     position: {x: 2.4, y: -1}
     startLit: 0
   - starType: 2
     position: {x: -1.2, y: 0.5}
     startLit: 0
-  - starType: 3
+  - starType: 4
     position: {x: 1.2, y: 0.5}
     startLit: 0
   - starType: 1
