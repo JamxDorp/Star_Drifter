@@ -1,5 +1,7 @@
 using UnityEngine;
+using StarDrifter.Core;
 using UnityEngine.Audio;
+using UnityEngine.SceneManagement;
 
 namespace StarDrifter.Audio
 {
@@ -18,7 +20,8 @@ namespace StarDrifter.Audio
         [SerializeField] private AudioSource sfxSource;
 
         [Header("Optional Custom Audio Clips")]
-        [SerializeField] private AudioClip ambientLoopClip;
+        [SerializeField] private AudioClip ambientMenuLoopClip;
+        [SerializeField] private AudioClip ambientGameplayLoopClip;
         [SerializeField] private AudioClip validLinkClip;
         [SerializeField] private AudioClip removeLinkClip;
         [SerializeField] private AudioClip invalidLinkClip;
@@ -64,6 +67,18 @@ namespace StarDrifter.Audio
             Instance = this;
             DontDestroyOnLoad(gameObject);
             Initialize();
+
+            SceneManager.sceneLoaded += OnSceneLoaded;
+        }
+
+        private void OnDestroy()
+        {
+            SceneManager.sceneLoaded -= OnSceneLoaded;
+        }
+
+        private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+        {
+            CheckAmbientLoop();
         }
 
         private void Initialize()
@@ -81,17 +96,7 @@ namespace StarDrifter.Audio
                 return;
             }
 
-            if (ambientLoopClip != null)
-            {
-                musicSource.clip = ambientLoopClip;
-            }
-
             ApplyVolumes(_musicVolume, _sfxVolume);
-
-            if (musicSource.clip != null && !musicSource.isPlaying)
-            {
-                musicSource.Play();
-            }
         }
 
         public void ApplyVolumes(float musicVolume, float sfxVolume)
@@ -112,18 +117,30 @@ namespace StarDrifter.Audio
                 {
                     sfxSource.volume = 1f;
                 }
+            }
+        }
 
+        public void CheckAmbientLoop(AudioClip clip = null)
+        {
+            if (clip != null)
+            {
+                ambientMenuLoopClip = clip;
+            }
+
+            if (musicSource == null || ambientMenuLoopClip == null || ambientGameplayLoopClip == null)
+            {
                 return;
             }
 
-            if (musicSource != null)
+            if (musicSource.clip != ambientMenuLoopClip && SceneManager.GetActiveScene().name != GameSceneNames.Level)
             {
-                musicSource.volume = _musicVolume;
+                musicSource.clip = ambientMenuLoopClip;
+                musicSource.Play();
             }
-
-            if (sfxSource != null)
+            else if (musicSource.clip != ambientGameplayLoopClip && SceneManager.GetActiveScene().name == GameSceneNames.Level)
             {
-                sfxSource.volume = _sfxVolume;
+                musicSource.clip = ambientGameplayLoopClip;
+                musicSource.Play();
             }
         }
 
