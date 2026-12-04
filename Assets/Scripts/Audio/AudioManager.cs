@@ -1,11 +1,21 @@
-using System.Collections;
 using UnityEngine;
+using UnityEngine.Audio;
 
 namespace StarDrifter.Audio
 {
     public sealed class AudioManager : MonoBehaviour
     {
+        private const string MusicVolumeParameter = "MusicVolume";
+        private const string SfxVolumeParameter = "SfxVolume";
+
         public static AudioManager Instance { get; private set; }
+
+        [Header("Mixer")]
+        [SerializeField] private AudioMixer mixer;
+
+        [Header("Sources")]
+        [SerializeField] private AudioSource musicSource;
+        [SerializeField] private AudioSource sfxSource;
 
         [Header("Optional Custom Audio Clips")]
         [SerializeField] private AudioClip ambientLoopClip;
@@ -18,11 +28,9 @@ namespace StarDrifter.Audio
         [Header("Optional Musical Scale Clips (Ascending)")]
         [SerializeField] private AudioClip[] scaleNoteClips;
 
-        private AudioSource _musicSource;
-        private AudioSource _sfxSource;
-
         private float _musicVolume = 0.65f;
         private float _sfxVolume = 0.85f;
+        private bool _initialized;
 
         public float MusicVolume => _musicVolume;
         public float SfxVolume => _sfxVolume;
@@ -41,10 +49,8 @@ namespace StarDrifter.Audio
                 return existing;
             }
 
-            GameObject go = new GameObject("AudioManager");
-            AudioManager created = go.AddComponent<AudioManager>();
-            created.InitializeIfNeeded();
-            return created;
+            Debug.LogError("AudioManager is missing from the scene. Add the AudioManager prefab.");
+            return null;
         }
 
         private void Awake()
@@ -62,92 +68,120 @@ namespace StarDrifter.Audio
 
         private void InitializeIfNeeded()
         {
-            if (_musicSource != null)
+            if (_initialized)
             {
                 return;
             }
 
-            _musicSource = gameObject.AddComponent<AudioSource>();
-            _musicSource.loop = true;
-            _musicSource.playOnAwake = false;
+            _initialized = true;
 
-            _sfxSource = gameObject.AddComponent<AudioSource>();
-            _sfxSource.loop = false;
-            _sfxSource.playOnAwake = false;
-
-            _musicSource.clip = ambientLoopClip != null ? ambientLoopClip : null;
-            _musicSource.volume = _musicVolume;
-            if (_musicSource.clip != null && !_musicSource.isPlaying)
+            if (musicSource == null || sfxSource == null)
             {
-                _musicSource.Play();
+                Debug.LogError("AudioManager is missing its Music or SFX AudioSource.", this);
+                return;
+            }
+
+            if (ambientLoopClip != null)
+            {
+                musicSource.clip = ambientLoopClip;
+            }
+
+            ApplyVolumes(_musicVolume, _sfxVolume);
+
+            if (musicSource.clip != null && !musicSource.isPlaying)
+            {
+                musicSource.Play();
             }
         }
 
         public void ApplyVolumes(float musicVolume, float sfxVolume)
         {
-            InitializeIfNeeded();
             _musicVolume = Mathf.Clamp01(musicVolume);
             _sfxVolume = Mathf.Clamp01(sfxVolume);
 
-            if (_musicSource != null)
+            if (mixer != null)
             {
-                _musicSource.volume = _musicVolume;
+                mixer.SetFloat(MusicVolumeParameter, LinearToDecibels(_musicVolume));
+                mixer.SetFloat(SfxVolumeParameter, LinearToDecibels(_sfxVolume));
+                if (musicSource != null)
+                {
+                    musicSource.volume = 1f;
+                }
+
+                if (sfxSource != null)
+                {
+                    sfxSource.volume = 1f;
+                }
+
+                return;
             }
-            if (_sfxSource != null)
+
+            if (musicSource != null)
             {
-                _sfxSource.volume = _sfxVolume;
+                musicSource.volume = _musicVolume;
+            }
+
+            if (sfxSource != null)
+            {
+                sfxSource.volume = _sfxVolume;
             }
         }
 
         public void PlayValidLink()
         {
-            PlayOneShot(validLinkClip != null ? validLinkClip : null, 0.7f);
+            PlayOneShot(validLinkClip, 0.7f);
         }
 
         public void PlayRemoveLink()
         {
-            PlayOneShot(removeLinkClip != null ? removeLinkClip : null, 0.55f);
+            PlayOneShot(removeLinkClip, 0.55f);
         }
 
         public void PlayInvalidLink()
         {
-            PlayOneShot(invalidLinkClip != null ? invalidLinkClip : null, 0.6f);
+            PlayOneShot(invalidLinkClip, 0.6f);
         }
 
         public void PlayUiClick()
         {
-            PlayOneShot(uiClickClip != null ? uiClickClip : null, 0.5f);
+            PlayOneShot(uiClickClip, 0.5f);
         }
 
         public void PlayScaleNote(int noteIndex, float volumeScale = 0.75f)
         {
-            InitializeIfNeeded();
-            if (scaleNoteClips != null && scaleNoteClips.Length > 0)
-            {
-                int clamped = Mathf.Clamp(noteIndex, 0, scaleNoteClips.Length - 1);
-                if (scaleNoteClips[clamped] != null)
-                {
-                    PlayOneShot(scaleNoteClips[clamped], volumeScale);
-                }
-            }
-        }
-
-        public void PlayCompletionMelody()
-        {
-            if (CompletePuzzleMelodyClip != null)
-            {
-                PlayOneShot(CompletePuzzleMelodyClip, 0.8f);
-            }
-        }
-
-        private void PlayOneShot(AudioClip clip, float relativeVolume)
-        {
-            if (clip == null || _sfxSource == null || _sfxVolume <= 0.001f)
+            if (scaleNoteClips == null || scaleNoteClips.Length == 0)
             {
                 return;
             }
 
-            _sfxSource.PlayOneShot(clip, Mathf.Clamp01(relativeVolume * _sfxVolume));
+            int clamped = Mathf.Clamp(noteIndex, 0, scaleNoteClips.Length - 1);
+            PlayOneShot(scaleNoteClips[clamped], volumeScale);
+        }
+
+        public void PlayCompletionMelody()
+        {
+            PlayOneShot(CompletePuzzleMelodyClip, 0.8f);
+        }
+
+        private void PlayOneShot(AudioClip clip, float relativeVolume)
+        {
+            if (clip == null || sfxSource == null || _sfxVolume <= 0.001f)
+            {
+                return;
+            }
+
+            float scale = mixer != null ? relativeVolume : relativeVolume * _sfxVolume;
+            sfxSource.PlayOneShot(clip, Mathf.Clamp01(scale));
+        }
+
+        private static float LinearToDecibels(float linear)
+        {
+            if (linear <= 0.0001f)
+            {
+                return -80f;
+            }
+
+            return Mathf.Log10(linear) * 20f;
         }
     }
 }
