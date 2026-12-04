@@ -45,7 +45,7 @@ namespace StarDrifter.Audio
             AudioManager existing = FindFirstObjectByType<AudioManager>();
             if (existing != null)
             {
-                existing.InitializeIfNeeded();
+                existing.Initialize();
                 return existing;
             }
 
@@ -63,10 +63,10 @@ namespace StarDrifter.Audio
 
             Instance = this;
             DontDestroyOnLoad(gameObject);
-            InitializeIfNeeded();
+            Initialize();
         }
 
-        private void InitializeIfNeeded()
+        private void Initialize()
         {
             if (_initialized)
             {
