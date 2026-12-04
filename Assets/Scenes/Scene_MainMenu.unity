@@ -2162,13 +2162,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3016358315180269691, guid: 523457afcffdce4468c4029391b37619, type: 3}
-      propertyPath: ambientMenuLoopClip
+      propertyPath: uiClickClip
       value: 
-      objectReference: {fileID: 8300000, guid: 11c2385560cd53849a4a449520439f82, type: 3}
-    - target: {fileID: 3016358315180269691, guid: 523457afcffdce4468c4029391b37619, type: 3}
-      propertyPath: ambientGameplayLoopClip
-      value: 
-      objectReference: {fileID: 8300000, guid: ef758e58d557d434bbecbcad819c357c, type: 3}
+      objectReference: {fileID: 8300000, guid: d257cdb6b3b78dd45991c54d3dc98bec, type: 3}
     - target: {fileID: 8733462562480502567, guid: 523457afcffdce4468c4029391b37619, type: 3}
       propertyPath: m_Name
       value: AudioManager
