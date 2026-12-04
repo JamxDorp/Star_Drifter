@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 183141b1dd2bad644999858ca0a659ea, type: 3}
+  m_Name: StarVisualConfig
+  m_EditorClassIdentifier: StarDrifter.Runtime::StarDrifter.Data.StarVisualConfig
+  entries:
+  - starType: 0
+    displayName: Source Star
+    shortRule: Starts lit or dark and never changes on its own.
+    onSprite: {fileID: 6805849627060807917, guid: ed61288f39a6ded4da163245adb5d61c, type: 3}
+    offSprite: {fileID: -3010072802892770280, guid: fdf1f61370e21f245b3c04878fc0e56e, type: 3}
+    litTint: {r: 1, g: 1, b: 1, a: 1}
+    darkTint: {r: 0.8, g: 0.85, b: 0.95, a: 1}
+  - starType: 1
+    displayName: Simple Star
+    shortRule: Lights up if at least one connected star is lit.
+    onSprite: {fileID: 4447446284768435967, guid: e622294a2f7d4504c8bf551d5a6e6ef2, type: 3}
+    offSprite: {fileID: -5372674775672898341, guid: 37d61718185a7964390cdc4b2af9c3b2, type: 3}
+    litTint: {r: 1, g: 1, b: 1, a: 1}
+    darkTint: {r: 0.8, g: 0.85, b: 0.95, a: 1}
+  - starType: 2
+    displayName: Dual Star
+    shortRule: Lights up only when both connected stars are lit.
+    onSprite: {fileID: 4098970112315626177, guid: fb45681a2f383524b9690b9a25b53c1b, type: 3}
+    offSprite: {fileID: -1480692117699839161, guid: d49879362f5401e4da099d556915128b, type: 3}
+    litTint: {r: 1, g: 1, b: 1, a: 1}
+    darkTint: {r: 0.8, g: 0.85, b: 0.95, a: 1}
+  - starType: 3
+    displayName: Contrary Star
+    shortRule: Lights up when only one connected star is lit.
+    onSprite: {fileID: -2497969030986338563, guid: 8fe17726c93d0b94289ea16de2dad00c, type: 3}
+    offSprite: {fileID: 3069373443269918974, guid: 6869726a85d717749af53ca1a5a245a7, type: 3}
+    litTint: {r: 1, g: 1, b: 1, a: 1}
+    darkTint: {r: 0.8, g: 0.85, b: 0.95, a: 1}
+  - starType: 4
+    displayName: Eclipse Star
+    shortRule: Lights up when its connected star is dark.
+    onSprite: {fileID: 5078471419184046949, guid: 34f398206bc2a184a9a910932dab7250, type: 3}
+    offSprite: {fileID: 35259472608878339, guid: 2ea682f007c7bc7459f33bbb10f57463, type: 3}
+    litTint: {r: 1, g: 1, b: 1, a: 1}
+    darkTint: {r: 0.8, g: 0.85, b: 0.95, a: 1}
+  - starType: 5
+    displayName: Pulsar Star
+    shortRule: Once lit, keeps shining even if its link is removed.
+    onSprite: {fileID: 2675961679889347166, guid: 34b15eb192d288841b5e96009c46592d, type: 3}
+    offSprite: {fileID: -7150715612150414341, guid: d05a91be98e98054f9ddc9626327f30e, type: 3}
+    litTint: {r: 1, g: 1, b: 1, a: 1}
+    darkTint: {r: 0.8, g: 0.85, b: 0.95, a: 1}
+  - starType: 6
+    displayName: Target Star
+    shortRule: Light this star at the top to complete the constellation.
+    onSprite: {fileID: -4119334708683220384, guid: 81cf92be06640284c8df45c495638a5a, type: 3}
+    offSprite: {fileID: 7481168559727824863, guid: 77fe2d49e5493d44c89bf30542e0683a, type: 3}
+    litTint: {r: 1, g: 1, b: 1, a: 1}
+    darkTint: {r: 0.85, g: 0.9, b: 1, a: 1}

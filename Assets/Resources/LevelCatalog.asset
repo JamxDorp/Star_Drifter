@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42c7e631c97632240a8069c57b943d9f, type: 3}
+  m_Name: LevelCatalog
+  m_EditorClassIdentifier: StarDrifter.Runtime::StarDrifter.Data.LevelCatalog
+  visualConfig: {fileID: 11400000, guid: 886ee319b87285e448921d58e267047a, type: 2}
+  levels:
+  - {fileID: 11400000, guid: b99528357fccabe4f88c7244cc909e64, type: 2}
+  - {fileID: 11400000, guid: 992d82c45951a644abdb341c85107e26, type: 2}
+  - {fileID: 11400000, guid: 35e7db5d008e71b49983de5b76dfef1f, type: 2}
+  - {fileID: 11400000, guid: 537985f6b0b981249843adb166851815, type: 2}
+  - {fileID: 11400000, guid: 0b1fb64c5c76ffe429f474fe9c03c2b2, type: 2}
+  - {fileID: 11400000, guid: cfd79dba4d724504598f2377e963ce4a, type: 2}
+  - {fileID: 11400000, guid: 8cf593a075650014e8d03cff7c367e94, type: 2}
+  - {fileID: 11400000, guid: 40fb60a942de55945afef2206522fd05, type: 2}
+  - {fileID: 11400000, guid: 2b15e00d2e37194478035f78d88c0ed6, type: 2}
+  - {fileID: 11400000, guid: 63a92d962f559274593e327198b05fad, type: 2}

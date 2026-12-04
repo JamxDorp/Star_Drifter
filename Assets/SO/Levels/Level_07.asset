@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b382e93dc230574e87e6a1ae1efbb49, type: 3}
+  m_Name: Level_07
+  m_EditorClassIdentifier: StarDrifter.Runtime::StarDrifter.Data.LevelData
+  levelNumber: 7
+  levelTitle: Echoes in Memory
+  constellationName: The Pendulum
+  storyCaption: A Pulsar remembers its spark. Click an old link to clear the path.
+  lineBudget: 5
+  optimalMoves: 6
+  maxLinkDistance: 3.75
+  stars:
+  - starType: 0
+    position: {x: -1.8, y: -2.7}
+    startLit: 0
+  - starType: 0
+    position: {x: 1.8, y: -2.7}
+    startLit: 1
+  - starType: 5
+    position: {x: -1.3, y: -0.7}
+    startLit: 0
+  - starType: 4
+    position: {x: 1.3, y: -0.7}
+    startLit: 0
+  - starType: 2
+    position: {x: -2.8, y: 0.6}
+    startLit: 0
+  - starType: 2
+    position: {x: 2.8, y: 0.6}
+    startLit: 0
+  - starType: 1
+    position: {x: -2.8, y: -1.3}
+    startLit: 0
+  - starType: 2
+    position: {x: 0, y: 1.3}
+    startLit: 0
+  - starType: 6
+    position: {x: 0, y: 3.4}
+    startLit: 0
+  constellationFigure: {fileID: 21300000, guid: bae2161beb86d8a45b117d28f2877c6d, type: 3}
+  mapNormalizedPosition: {x: 0.72, y: 0.34}
+  optimalVisualSegments: []
