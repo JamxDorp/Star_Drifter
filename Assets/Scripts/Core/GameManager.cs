@@ -3,6 +3,7 @@ using StarDrifter.Audio;
 using StarDrifter.Data;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 namespace StarDrifter.Core
 {
@@ -31,13 +32,13 @@ namespace StarDrifter.Core
             GameManager existing = FindFirstObjectByType<GameManager>();
             if (existing != null)
             {
-                existing.InitializeIfNeeded();
+                existing.Initialize();
                 return existing;
             }
 
             GameObject go = new GameObject("GameManager");
             GameManager created = go.AddComponent<GameManager>();
-            created.InitializeIfNeeded();
+            created.Initialize();
             return created;
         }
 
@@ -51,10 +52,11 @@ namespace StarDrifter.Core
 
             Instance = this;
             DontDestroyOnLoad(gameObject);
-            InitializeIfNeeded();
+            Initialize();
+            StartCoroutine(InitializeAudio());
         }
 
-        private void InitializeIfNeeded()
+        private void Initialize()
         {
             if (levelCatalog == null)
             {
@@ -65,8 +67,6 @@ namespace StarDrifter.Core
             {
                 _saveData = SaveSystem.Load();
             }
-
-            AudioManager.EnsureInstance().ApplyVolumes(_saveData.musicVolume, _saveData.sfxVolume);
         }
 
         public LevelData GetCurrentLevelData()
@@ -115,11 +115,6 @@ namespace StarDrifter.Core
 
         public void SetAudioVolumes(float musicVolume, float sfxVolume)
         {
-            if (_saveData == null)
-            {
-                _saveData = SaveSystem.Load();
-            }
-
             _saveData.musicVolume = Mathf.Clamp01(musicVolume);
             _saveData.sfxVolume = Mathf.Clamp01(sfxVolume);
             SaveSystem.Save(_saveData);
@@ -185,6 +180,21 @@ namespace StarDrifter.Core
             #else
                         Application.Quit();
             #endif
+        }
+
+        private IEnumerator InitializeAudio()
+        {
+            yield return null;
+
+            AudioManager audioManager = AudioManager.EnsureInstance();
+
+            if (audioManager != null && _saveData != null)
+            {
+                audioManager.ApplyVolumes(
+                    _saveData.musicVolume,
+                    _saveData.sfxVolume
+                );
+            }
         }
     }
 }

@@ -35,9 +35,6 @@ namespace StarDrifter.Audio
         private float _sfxVolume = 0.85f;
         private bool _initialized;
 
-        public float MusicVolume => _musicVolume;
-        public float SfxVolume => _sfxVolume;
-
         public static AudioManager EnsureInstance()
         {
             if (Instance != null)
@@ -104,29 +101,14 @@ namespace StarDrifter.Audio
             _musicVolume = Mathf.Clamp01(musicVolume);
             _sfxVolume = Mathf.Clamp01(sfxVolume);
 
-            if (mixer != null)
-            {
-                mixer.SetFloat(MusicVolumeParameter, LinearToDecibels(_musicVolume));
-                mixer.SetFloat(SfxVolumeParameter, LinearToDecibels(_sfxVolume));
-                if (musicSource != null)
-                {
-                    musicSource.volume = 1f;
-                }
-
-                if (sfxSource != null)
-                {
-                    sfxSource.volume = 1f;
-                }
-            }
+            mixer.SetFloat(MusicVolumeParameter, LinearToDecibels(_musicVolume));
+            mixer.SetFloat(SfxVolumeParameter, LinearToDecibels(_sfxVolume));
+            musicSource.volume = 1f;               
+            sfxSource.volume = 1f;
         }
 
         public void CheckAmbientLoop(AudioClip clip = null)
         {
-            if (clip != null)
-            {
-                ambientMenuLoopClip = clip;
-            }
-
             if (musicSource == null || ambientMenuLoopClip == null || ambientGameplayLoopClip == null)
             {
                 return;
