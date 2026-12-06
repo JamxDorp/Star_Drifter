@@ -35,6 +35,8 @@ namespace StarDrifter.UI
         [SerializeField] private GameObject pauseGuideView;
         [SerializeField] private Slider musicVolumeSlider;
         [SerializeField] private Slider sfxVolumeSlider;
+        [SerializeField] private TMP_Dropdown resolutionDropdown;
+        [SerializeField] private TMP_Dropdown displayModeDropdown;
 
         [Header("Level Complete Overlay")]
         [SerializeField] private GameObject completePanel;
@@ -62,6 +64,7 @@ namespace StarDrifter.UI
         private void Start()
         {
             GameManager gm = GameManager.EnsureInstance();
+            gm.ConfigureVideoSettings(resolutionDropdown, displayModeDropdown);
             if (musicVolumeSlider != null)
             {
                 musicVolumeSlider.SetValueWithoutNotify(gm.SaveData.musicVolume);
