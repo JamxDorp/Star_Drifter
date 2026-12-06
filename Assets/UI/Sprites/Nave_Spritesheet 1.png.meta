@@ -1,0 +1,503 @@
+fileFormatVersion: 2
+guid: c8d56decf505f4e4d8f3628150a4d557
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5278544744264343570
+    second: Nave_Spritesheet 1_0
+  - first:
+      213: 9165305039081300115
+    second: Nave_Spritesheet 1_1
+  - first:
+      213: -676514379875465443
+    second: Nave_Spritesheet 1_2
+  - first:
+      213: 7062851592892794553
+    second: Nave_Spritesheet 1_3
+  - first:
+      213: -3755432086048518356
+    second: Nave_Spritesheet 1_4
+  - first:
+      213: -6958242479573543295
+    second: Nave_Spritesheet 1_5
+  - first:
+      213: 7832966850498761630
+    second: Nave_Spritesheet 1_6
+  - first:
+      213: 8148785762204368959
+    second: Nave_Spritesheet 1_7
+  - first:
+      213: 3597723269731634022
+    second: Nave_Spritesheet 1_8
+  - first:
+      213: 6520059170002006986
+    second: Nave_Spritesheet 1_9
+  - first:
+      213: 2865723834724244625
+    second: Nave_Spritesheet 1_10
+  - first:
+      213: 3349192514435318462
+    second: Nave_Spritesheet 1_11
+  - first:
+      213: -407902846554623480
+    second: Nave_Spritesheet 1_12
+  - first:
+      213: -7677136680709604316
+    second: Nave_Spritesheet 1_13
+  - first:
+      213: 8761753996435261794
+    second: Nave_Spritesheet 1_14
+  - first:
+      213: -1256443030781025442
+    second: Nave_Spritesheet 1_15
+  - first:
+      213: 4564980239675071692
+    second: Nave_Spritesheet 1_16
+  - first:
+      213: 4810294085539714974
+    second: Nave_Spritesheet 1_17
+  - first:
+      213: -4776366029465231000
+    second: Nave_Spritesheet 1_18
+  - first:
+      213: 4115317529731484412
+    second: Nave_Spritesheet 1_19
+  - first:
+      213: 8946041040176522927
+    second: Nave_Spritesheet 1_20
+  - first:
+      213: -3352155596377427787
+    second: Nave_Spritesheet 1_21
+  - first:
+      213: -2051098007795594575
+    second: Nave_Spritesheet 1_22
+  - first:
+      213: -3736892217887308170
+    second: Nave_Spritesheet 1_23
+  - first:
+      213: 8287585422741057388
+    second: Nave_Spritesheet 1_24
+  - first:
+      213: -8324602987059486278
+    second: Nave_Spritesheet 1_25
+  - first:
+      213: -8822412910944499555
+    second: Nave_Spritesheet 1_26
+  - first:
+      213: -7886880426227154556
+    second: Nave_Spritesheet 1_27
+  - first:
+      213: -7084547654961258094
+    second: Nave_Spritesheet 1_28
+  - first:
+      213: 1275510475418549248
+    second: Nave_Spritesheet 1_29
+  - first:
+      213: 8706922168901654183
+    second: Nave_Spritesheet 1_30
+  - first:
+      213: -3330114603487209930
+    second: Nave_Spritesheet 1_31
+  - first:
+      213: 8459720635359304910
+    second: Nave_Spritesheet 1_32
+  - first:
+      213: -1595752766860225010
+    second: Nave_Spritesheet 1_33
+  - first:
+      213: 1470114229915708308
+    second: Nave_Spritesheet 1_34
+  - first:
+      213: 8064668205027113999
+    second: Nave_Spritesheet 1_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 124
+        width: 130
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef5e13a587deb6b0800000000000000
+      internalID: -5278544744264343570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_1
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 124
+        width: 131
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 782c0483a4322334a969f53cb93142c0
+      internalID: 9165305039081300115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_2
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 124
+        width: 130
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a20fcfb0b257e428c6c7bc107720cd
+      internalID: -676514379875465443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_3
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 124
+        width: 131
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0423e611f11312e47a0e81393a035b36
+      internalID: 7062851592892794553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 62
+        width: 131
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7cd32c60fcd2a14bb5eb55de2a11ca4
+      internalID: -3755432086048518356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_5
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 62
+        width: 130
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ee993169d69e364da1967c90d05851d
+      internalID: -6958242479573543295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_6
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 62
+        width: 129
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7d4b47eebb2ea54bac9cb44de48d81a
+      internalID: 7832966850498761630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_7
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 62
+        width: 131
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56addc182fe46174080f39c8bc5c5da4
+      internalID: 8148785762204368959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 131
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11e695a6576eaee4aaa3c7eef4be6ca6
+      internalID: 3597723269731634022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_9
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 0
+        width: 129
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6121ea9600e08014a8eea7897a421f75
+      internalID: 6520059170002006986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_10
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 0
+        width: 131
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc1f296b35727274ca291a0811f38d56
+      internalID: 2865723834724244625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nave_Spritesheet 1_11
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 0
+        width: 131
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2de98f662272bc4a814658629199d69
+      internalID: 3349192514435318462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cb7966ed436a3984ebf90b30cdb80017
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":131.0,"y":62.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Nave_Spritesheet 1_0: -5278544744264343570
+      Nave_Spritesheet 1_1: 9165305039081300115
+      Nave_Spritesheet 1_10: 2865723834724244625
+      Nave_Spritesheet 1_11: 3349192514435318462
+      Nave_Spritesheet 1_2: -676514379875465443
+      Nave_Spritesheet 1_3: 7062851592892794553
+      Nave_Spritesheet 1_4: -3755432086048518356
+      Nave_Spritesheet 1_5: -6958242479573543295
+      Nave_Spritesheet 1_6: 7832966850498761630
+      Nave_Spritesheet 1_7: 8148785762204368959
+      Nave_Spritesheet 1_8: 3597723269731634022
+      Nave_Spritesheet 1_9: 6520059170002006986
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

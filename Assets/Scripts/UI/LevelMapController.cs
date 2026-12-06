@@ -17,10 +17,9 @@ namespace StarDrifter.UI
         [SerializeField] private List<Button> levelButtons;
 
         [Header("Visual Style")]
-        [SerializeField] private Sprite nodeCircleSprite;
-        [SerializeField] private Sprite starIconSprite;
+        [SerializeField] private Sprite starIconSpriteLit;
+        [SerializeField] private Sprite starIconSpriteDim;
         [SerializeField] private Color unlockedNodeColor = new Color(1.0f, 0.89f, 0.30f, 1f);
-        [SerializeField] private Color completedNodeColor = new Color(1.0f, 0.96f, 0.65f, 1f);
         [SerializeField] private Color lockedNodeColor = new Color(0.28f, 0.35f, 0.48f, 0.75f);
         [SerializeField] private Color litSkyLineColor = new Color(0.95f, 0.85f, 0.38f, 0.78f);
         [SerializeField] private Color dimSkyLineColor = new Color(0.32f, 0.42f, 0.62f, 0.35f);

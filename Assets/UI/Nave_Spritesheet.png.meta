@@ -1,0 +1,317 @@
+fileFormatVersion: 2
+guid: c1adaa3d09124039af01436bde7a4db0
+TextureImporter:
+  internalIDToNameTable:
+  - first: {213: 21300000}\n    second: nave_00\n  - first: {213: 21300001}\n    second: nave_01\n  - first: {213: 21300002}\n    second: nave_02\n  - first: {213: 21300003}\n    second: nave_03\n  - first: {213: 21300004}\n    second: nave_04\n  - first: {213: 21300005}\n    second: nave_05\n  - first: {213: 21300006}\n    second: nave_06\n  - first: {213: 21300007}\n    second: nave_07\n  - first: {213: 21300008}\n    second: nave_08\n  - first: {213: 21300009}\n    second: nave_09\n  - first: {213: 21300010}\n    second: nave_10\n  - first: {213: 21300011}\n    second: nave_11\n  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+  - serializedVersion: 2
+    name: nave_00
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 124
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: 846ffb0c48934fcf834b26b1088e498d
+    internalID: 21300000
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  - serializedVersion: 2
+    name: nave_01
+    rect:
+      serializedVersion: 2
+      x: 131
+      y: 124
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: 1c72cea72b6f4f36b5cf328753de833b
+    internalID: 21300001
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  - serializedVersion: 2
+    name: nave_02
+    rect:
+      serializedVersion: 2
+      x: 262
+      y: 124
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: 56731a8d85a8454698a5d8a6ac002ca3
+    internalID: 21300002
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  - serializedVersion: 2
+    name: nave_03
+    rect:
+      serializedVersion: 2
+      x: 393
+      y: 124
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: 4ae8c11fe0454be394ae2eeabace8707
+    internalID: 21300003
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  - serializedVersion: 2
+    name: nave_04
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 62
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: 0fe22d145bf143d0bc20b4e0e2489f92
+    internalID: 21300004
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  - serializedVersion: 2
+    name: nave_05
+    rect:
+      serializedVersion: 2
+      x: 131
+      y: 62
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: a5db8030e0d348e2b055ea35ca647131
+    internalID: 21300005
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  - serializedVersion: 2
+    name: nave_06
+    rect:
+      serializedVersion: 2
+      x: 262
+      y: 62
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: 6e3bc335a9a0477c9e6d7ffdba27cf27
+    internalID: 21300006
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  - serializedVersion: 2
+    name: nave_07
+    rect:
+      serializedVersion: 2
+      x: 393
+      y: 62
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: 93a93943783a41b583c3b903f7bd0632
+    internalID: 21300007
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  - serializedVersion: 2
+    name: nave_08
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: 875daf8a6c184fcab61e4803a2d98d6c
+    internalID: 21300008
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  - serializedVersion: 2
+    name: nave_09
+    rect:
+      serializedVersion: 2
+      x: 131
+      y: 0
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: 9f41f4e6938c400280a77c9c374df720
+    internalID: 21300009
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  - serializedVersion: 2
+    name: nave_10
+    rect:
+      serializedVersion: 2
+      x: 262
+      y: 0
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: 53afbcd357d4476cb0202bf30fe122b3
+    internalID: 21300010
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  - serializedVersion: 2
+    name: nave_11
+    rect:
+      serializedVersion: 2
+      x: 393
+      y: 0
+      width: 131
+      height: 62
+    alignment: 9
+    pivot: {x: 0.5, y: 0.5}
+    border: {x: 0, y: 0, z: 0, w: 0}
+    outline: []
+    physicsShape: []
+    tessellationDetail: -1
+    bones: []
+    spriteID: 4281bfd6ef2c40d4bf030f2c254ea18b
+    internalID: 21300011
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 846ffb0c48934fcf834b26b1088e498d
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+  spritePackingTag:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:
