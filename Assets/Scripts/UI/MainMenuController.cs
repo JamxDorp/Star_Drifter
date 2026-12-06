@@ -12,6 +12,7 @@ namespace StarDrifter.UI
         [Header("Panels")]
         [SerializeField] private GameObject mainPanel;
         [SerializeField] private GameObject settingsPanel;
+        [SerializeField] private GameObject resetConfirmationPopup;
 
         [Header("UI Elements")]
         [SerializeField] private TMP_Text playButtonLabel;
@@ -23,6 +24,11 @@ namespace StarDrifter.UI
 
         private void Start()
         {
+            if (resetConfirmationPopup != null)
+            {
+                resetConfirmationPopup.SetActive(false);
+            }
+
             GameManager gm = GameManager.EnsureInstance();
             gm.ConfigureVideoSettings(resolutionDropdown, displayModeDropdown);
             ShowMainPanel();
@@ -86,6 +92,29 @@ namespace StarDrifter.UI
         public void OnResetProgressClicked()
         {
             AudioManager.EnsureInstance().PlayUiClick();
+            if (resetConfirmationPopup != null)
+            {
+                resetConfirmationPopup.SetActive(true);
+            }
+        }
+
+        public void OnCancelResetProgressClicked()
+        {
+            AudioManager.EnsureInstance().PlayUiClick();
+            if (resetConfirmationPopup != null)
+            {
+                resetConfirmationPopup.SetActive(false);
+            }
+        }
+
+        public void OnConfirmResetProgressClicked()
+        {
+            AudioManager.EnsureInstance().PlayUiClick();
+            if (resetConfirmationPopup != null)
+            {
+                resetConfirmationPopup.SetActive(false);
+            }
+
             GameManager gm = GameManager.EnsureInstance();
             gm.ResetSaveProgress();
             RefreshSummary(gm);
