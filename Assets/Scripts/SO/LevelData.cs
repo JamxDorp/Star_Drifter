@@ -93,7 +93,7 @@ namespace StarDrifter.Data
                 return 3;
             }
 
-            if (movesUsed <= optimalMoves + 1)
+            if (movesUsed <= optimalMoves + 2)
             {
                 return 2;
             }
