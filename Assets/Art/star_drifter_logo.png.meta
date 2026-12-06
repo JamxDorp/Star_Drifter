@@ -1,40 +1,40 @@
 fileFormatVersion: 2
-guid: 71518ead3620d204fb9c6d079bbd2f87
+guid: fb4f855187c387c478de4df13f8273e6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8355678780834631199
-    second: StarDrifter-Logo_0
+      213: 9087963374387189260
+    second: star_drifter_logo_0
   - first:
-      213: 1852429002154934258
-    second: StarDrifter-Logo_1
+      213: 5235346097797222035
+    second: star_drifter_logo_1
   - first:
-      213: -2902995230022098945
-    second: StarDrifter-Logo_2
+      213: -1138051864551777706
+    second: star_drifter_logo_2
   - first:
-      213: -2841590611427786003
-    second: StarDrifter-Logo_3
+      213: 8122421830431828855
+    second: star_drifter_logo_3
   - first:
-      213: -8888751675341294522
-    second: StarDrifter-Logo_4
+      213: -7341858035250709736
+    second: star_drifter_logo_4
   - first:
-      213: -4483471203936467252
-    second: StarDrifter-Logo_5
+      213: -8189817587118049764
+    second: star_drifter_logo_5
   - first:
-      213: 8922291388073247881
-    second: StarDrifter-Logo_6
+      213: 2473916785352800569
+    second: star_drifter_logo_6
   - first:
-      213: 3311849267538113981
-    second: StarDrifter-Logo_7
+      213: 8340318465484895455
+    second: star_drifter_logo_7
   - first:
-      213: 6119045745654321609
-    second: StarDrifter-Logo_8
+      213: -23412477954728748
+    second: star_drifter_logo_8
   - first:
-      213: -3613925971813422798
-    second: StarDrifter-Logo_9
+      213: 4765346565284205896
+    second: star_drifter_logo_9
   - first:
-      213: 2335622618418846916
-    second: StarDrifter-Logo_10
+      213: 5460206314871545222
+    second: star_drifter_logo_10
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -130,13 +130,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: StarDrifter-Logo_0
+      name: star_drifter_logo_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 9
-        width: 66
-        height: 87
+        x: 35
+        y: 239
+        width: 230
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -145,20 +145,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f1ecae4b49555f370800000000000000
-      internalID: 8355678780834631199
+      spriteID: c06db16f98eee1e70800000000000000
+      internalID: 9087963374387189260
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: StarDrifter-Logo_1
+      name: star_drifter_logo_1
       rect:
         serializedVersion: 2
-        x: 74
-        y: 9
-        width: 67
-        height: 87
+        x: 275
+        y: 239
+        width: 194
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -167,20 +167,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2ff7315ec5625b910800000000000000
-      internalID: 1852429002154934258
+      spriteID: 39e4e63b98fa7a840800000000000000
+      internalID: 5235346097797222035
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: StarDrifter-Logo_2
+      name: star_drifter_logo_2
       rect:
         serializedVersion: 2
-        x: 149
-        y: 9
-        width: 67
-        height: 87
+        x: 443
+        y: 239
+        width: 194
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -189,20 +189,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fff11e1183d76b7d0800000000000000
-      internalID: -2902995230022098945
+      spriteID: 65a9b6ddbd3d430f0800000000000000
+      internalID: -1138051864551777706
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: StarDrifter-Logo_3
+      name: star_drifter_logo_3
       rect:
         serializedVersion: 2
-        x: 224
-        y: 9
-        width: 67
-        height: 87
+        x: 659
+        y: 239
+        width: 218
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -211,20 +211,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: de203c0f464a098d0800000000000000
-      internalID: -2841590611427786003
+      spriteID: 77b64cece93a8b070800000000000000
+      internalID: 8122421830431828855
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: StarDrifter-Logo_4
+      name: star_drifter_logo_4
       rect:
         serializedVersion: 2
-        x: 324
-        y: 9
-        width: 67
-        height: 87
+        x: 935
+        y: 239
+        width: 182
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -233,20 +233,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 644bf96227fc4a480800000000000000
-      internalID: -8888751675341294522
+      spriteID: 81bb889040b7c1a90800000000000000
+      internalID: -7341858035250709736
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: StarDrifter-Logo_5
+      name: star_drifter_logo_5
       rect:
         serializedVersion: 2
-        x: 399
-        y: 9
-        width: 67
-        height: 87
+        x: 1127
+        y: 239
+        width: 182
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -255,20 +255,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cc68ca8c1b287c1c0800000000000000
-      internalID: -4483471203936467252
+      spriteID: c16f498cb4ce75e80800000000000000
+      internalID: -8189817587118049764
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: StarDrifter-Logo_6
+      name: star_drifter_logo_6
       rect:
         serializedVersion: 2
-        x: 474
-        y: 9
-        width: 37
-        height: 87
+        x: 1319
+        y: 239
+        width: 62
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -277,20 +277,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 98402a0ceb852db70800000000000000
-      internalID: 8922291388073247881
+      spriteID: 93974da753e155220800000000000000
+      internalID: 2473916785352800569
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: StarDrifter-Logo_7
+      name: star_drifter_logo_7
       rect:
         serializedVersion: 2
-        x: 519
-        y: 9
-        width: 67
-        height: 87
+        x: 1391
+        y: 239
+        width: 182
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -299,20 +299,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: db53f35ac5d06fd20800000000000000
-      internalID: 3311849267538113981
+      spriteID: fd4bbd89473ceb370800000000000000
+      internalID: 8340318465484895455
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: StarDrifter-Logo_8
+      name: star_drifter_logo_8
       rect:
         serializedVersion: 2
-        x: 594
-        y: 9
-        width: 67
-        height: 87
+        x: 1583
+        y: 239
+        width: 182
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -321,20 +321,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9c157128fa73be450800000000000000
-      internalID: 6119045745654321609
+      spriteID: 4dc5230b972dcaff0800000000000000
+      internalID: -23412477954728748
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: StarDrifter-Logo_9
+      name: star_drifter_logo_9
       rect:
         serializedVersion: 2
-        x: 669
-        y: 9
-        width: 67
-        height: 87
+        x: 1775
+        y: 239
+        width: 182
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -343,20 +343,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 239a08dd971c8ddc0800000000000000
-      internalID: -3613925971813422798
+      spriteID: 84594670479e12240800000000000000
+      internalID: 4765346565284205896
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: StarDrifter-Logo_10
+      name: star_drifter_logo_10
       rect:
         serializedVersion: 2
-        x: 744
-        y: 9
-        width: 66
-        height: 87
+        x: 1967
+        y: 239
+        width: 182
+        height: 266
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -365,8 +365,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4cc1934956cc96020800000000000000
-      internalID: 2335622618418846916
+      spriteID: 68d5346c6bc86cb40800000000000000
+      internalID: 5460206314871545222
       vertices: []
       indices: 
       edges: []
@@ -385,17 +385,17 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      StarDrifter-Logo_0: 8355678780834631199
-      StarDrifter-Logo_1: 1852429002154934258
-      StarDrifter-Logo_10: 2335622618418846916
-      StarDrifter-Logo_2: -2902995230022098945
-      StarDrifter-Logo_3: -2841590611427786003
-      StarDrifter-Logo_4: -8888751675341294522
-      StarDrifter-Logo_5: -4483471203936467252
-      StarDrifter-Logo_6: 8922291388073247881
-      StarDrifter-Logo_7: 3311849267538113981
-      StarDrifter-Logo_8: 6119045745654321609
-      StarDrifter-Logo_9: -3613925971813422798
+      star_drifter_logo_0: 9087963374387189260
+      star_drifter_logo_1: 5235346097797222035
+      star_drifter_logo_10: 5460206314871545222
+      star_drifter_logo_2: -1138051864551777706
+      star_drifter_logo_3: 8122421830431828855
+      star_drifter_logo_4: -7341858035250709736
+      star_drifter_logo_5: -8189817587118049764
+      star_drifter_logo_6: 2473916785352800569
+      star_drifter_logo_7: 8340318465484895455
+      star_drifter_logo_8: -23412477954728748
+      star_drifter_logo_9: 4765346565284205896
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
