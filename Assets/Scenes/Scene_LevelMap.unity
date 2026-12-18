@@ -7542,7 +7542,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 760695070697825989, guid: 50c1fd0952dc2a64a9e38d1395e3128f, type: 3}
       propertyPath: m_Name
-      value: NightSkyBackdrop
+      value: BG1
       objectReference: {fileID: 0}
     - target: {fileID: 6005662999729728882, guid: 50c1fd0952dc2a64a9e38d1395e3128f, type: 3}
       propertyPath: m_LocalPosition.x
